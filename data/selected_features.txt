@@ -1,0 +1,15 @@
+Cabin_Missing
+Title_Weight
+Pclass
+Pclass_Fare_log
+FamilySize
+Pclass_Fare
+Fare
+Age_Title
+FarePerPerson_log
+Age
+PassengerId
+FarePerPerson
+Fare_log
+Sex_female
+Sex_male
